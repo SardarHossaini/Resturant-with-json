@@ -80,3 +80,24 @@ nav ul li a:hover {
   grid-gap: 25px;
   margin: 50px 0;
 }
+.card {
+  width: 100%;
+  background-color: wheat;
+  padding: 10px;
+  border-radius: 10px;
+}
+.card img {
+  width: 100%;
+}
+.card-title {
+  margin: 25px 0;
+}
+.card-body {
+  padding: 10px;
+}
+.card-body p {
+  padding: 25px 1px;
+}
+.time {
+  text-align: center;
+}
