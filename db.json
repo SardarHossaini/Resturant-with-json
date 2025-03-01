@@ -1,0 +1,42 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Post1",
+      "like": 14,
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam impedit, accusantium neque, explicabo deleniti aspernatur aliquid id hic architecto doloribus delectus quasi. Soluta est placeat dicta iusto. Ab nobis fugit dolores accusantium quia reprehenderit, neque eius deserunt, exercitationem, asperiores quisquam."
+    },
+    {
+      "id": "2",
+      "like": 30,
+      "title": "Post2",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam impedit, accusantium neque, explicabo deleniti aspernatur aliquid id hic architecto doloribus delectus quasi. Soluta est placeat dicta iusto. Ab nobis fugit dolores accusantium quia reprehenderit, neque eius deserunt, exercitationem, asperiores quisquam."
+    },
+    {
+      "id": "3",
+      "like": 45,
+      "title": "Post3",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam impedit, accusantium neque, explicabo deleniti aspernatur aliquid id hic architecto doloribus delectus quasi. Soluta est placeat dicta iusto. Ab nobis fugit dolores accusantium quia reprehenderit, neque eius deserunt, exercitationem, asperiores quisquam."
+    }
+  ],
+  "card": [
+    {
+      "id": "3",
+      "like": 16,
+      "title": "Cart3",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam impedit, accusantium neque, explicabo deleniti aspernatur aliquid id hic architecto doloribus delectus quasi. Soluta est placeat dicta iusto. Ab nobis fugit dolores accusantium quia reprehenderit, neque eius deserunt, exercitationem, asperiores quisquam."
+    },
+    {
+      "id": "2f85",
+      "title": "Sardar",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam impedit, accusantium neque, explicabo deleniti aspernatur aliquid id hic architecto doloribus delectus quasi. Soluta est placeat dicta iusto. Ab nobis fugit dolores accusantium quia reprehenderit, neque eius deserunt, exercitationem, asperiores quisquam.",
+      "like": 34
+    },
+    {
+      "id": "cda3",
+      "title": "adddd",
+      "body": "sdssss",
+      "like": 34
+    }
+  ]
+}
