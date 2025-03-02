@@ -18,3 +18,21 @@ const request = async () => {
 };
 
 window.addEventListener("DOMContentLoaded", () => request());
+
+// const test2 = document.querySelector(".test2");
+// const requestpost = async () => {
+//   let request = await fetch("http://localhost:3000/posts");
+//   const req = await request.json();
+//   let tem = "";
+//   req.forEach((post) => {
+//     tem += `
+//     <div class="post">
+//         <h2 class="post-title">${post.title}</h2>
+//         <p class="post-body">${post.body.slice(0, 200)}</p>
+//         <a href="details.html?id=${post.id}" > Read More...</a>
+//       </div>
+//     `;
+//   });
+//   test2.innerHTML = tem;
+// };
+// window.addEventListener("DOMContentLoaded", () => requestpost());
