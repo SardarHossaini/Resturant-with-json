@@ -36,3 +36,23 @@ window.addEventListener("DOMContentLoaded", () => request());
 //   test2.innerHTML = tem;
 // };
 // window.addEventListener("DOMContentLoaded", () => requestpost());
+const test2 = document.querySelector(".test2");
+
+const requestpost = async () => {
+  let url = await fetch("http://localhost:3000/posts?_sort=like&_order=desc");
+  const req = await url.json();
+  let tem = "";
+  req.forEach((post) => {
+    tem += `
+    <div class="post">
+      <h1 class="post-title">${post.title}</h1>
+      <span class="post-like"><small>${post.like}</small></span>
+      <p class="post-body">${post.body.slice(0, 220)}</p>
+      <a href="details.html?id=${post.id}">Read more</a>
+    </div>
+    `;
+  });
+  test2.innerHTML = tem;
+};
+
+window.addEventListener("DOMContentLoaded", () => requestpost());
